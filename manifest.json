@@ -1,0 +1,17 @@
+{
+  "name":"Herramienta QR Todo en Uno",
+  "short_name":"QR Cute",
+  "description":"Generador y lector de códigos QR",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#fff0f6",
+  "theme_color":"#f8bbd0",
+  "icons":[
+    {
+      "src":"icon.png",
+      "sizes":"512x512",
+      "type":"image/png",
+      "purpose":"any maskable"
+    }
+  ]
+}
